@@ -1,0 +1,14 @@
+# Streamlit secrets (contains real credentials - do not commit)
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*.class
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
